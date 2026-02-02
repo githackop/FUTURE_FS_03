@@ -1,0 +1,248 @@
+.diet-plans {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+}
+
+.diet-plans .section-title h2,
+.diet-plans .section-title p {
+  color: var(--white);
+}
+
+.diet-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.diet-tab {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 25px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid transparent;
+  border-radius: 50px;
+  color: var(--white);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.diet-tab:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.diet-tab.active.tab-red {
+  background: var(--fitness-red);
+  border-color: var(--fitness-red);
+}
+
+.diet-tab.active.tab-blue {
+  background: var(--electric-blue);
+  border-color: var(--electric-blue);
+}
+
+.diet-tab.active.tab-green {
+  background: var(--neon-green);
+  border-color: var(--neon-green);
+  color: var(--primary-black);
+}
+
+.tab-icon {
+  font-size: 1.3rem;
+}
+
+.diet-content {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.diet-card {
+  background: var(--white);
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.diet-header {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 30px;
+  background: var(--bg-light);
+}
+
+.diet-icon {
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  border-radius: 20px;
+}
+
+.diet-red .diet-icon {
+  background: rgba(231, 76, 60, 0.15);
+}
+
+.diet-blue .diet-icon {
+  background: rgba(52, 152, 219, 0.15);
+}
+
+.diet-green .diet-icon {
+  background: rgba(46, 204, 113, 0.15);
+}
+
+.diet-info h3 {
+  font-size: 1.8rem;
+  color: var(--primary-black);
+  margin-bottom: 5px;
+}
+
+.diet-goal {
+  color: var(--gray-medium);
+  margin-bottom: 10px;
+}
+
+.diet-calories {
+  display: inline-block;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.diet-red .diet-calories {
+  background: rgba(231, 76, 60, 0.15);
+  color: var(--fitness-red);
+}
+
+.diet-blue .diet-calories {
+  background: rgba(52, 152, 219, 0.15);
+  color: var(--electric-blue);
+}
+
+.diet-green .diet-calories {
+  background: rgba(46, 204, 113, 0.15);
+  color: #27ae60;
+}
+
+.diet-body {
+  padding: 30px;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 40px;
+}
+
+.meals-section h4,
+.tips-section h4 {
+  font-size: 1.2rem;
+  color: var(--primary-black);
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--bg-light);
+}
+
+.meals-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.meal-item {
+  background: var(--bg-light);
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.meal-time {
+  display: block;
+  font-weight: 600;
+  color: var(--primary-black);
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+}
+
+.meal-item p {
+  color: var(--gray-medium);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.tips-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.tips-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: var(--text-dark);
+  line-height: 1.5;
+}
+
+.tip-check {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  font-size: 0.8rem;
+  flex-shrink: 0;
+}
+
+.diet-red .tip-check {
+  background: rgba(231, 76, 60, 0.15);
+  color: var(--fitness-red);
+}
+
+.diet-blue .tip-check {
+  background: rgba(52, 152, 219, 0.15);
+  color: var(--electric-blue);
+}
+
+.diet-green .tip-check {
+  background: rgba(46, 204, 113, 0.15);
+  color: #27ae60;
+}
+
+.diet-footer {
+  padding: 25px 30px;
+  background: var(--bg-light);
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .diet-tabs {
+    gap: 10px;
+  }
+  
+  .diet-tab {
+    padding: 12px 18px;
+    font-size: 0.9rem;
+  }
+  
+  .tab-title {
+    display: none;
+  }
+  
+  .diet-header {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .diet-body {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  
+  .meals-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,206 @@
+.membership {
+  background: var(--bg-light);
+}
+
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+.plan-card {
+  background: var(--white);
+  border-radius: 25px;
+  padding: 40px 30px;
+  text-align: center;
+  position: relative;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.plan-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+}
+
+.plan-card.popular {
+  border-color: var(--fitness-red);
+  transform: scale(1.05);
+  box-shadow: 0 20px 60px rgba(231, 76, 60, 0.2);
+}
+
+.plan-card.popular:hover {
+  transform: scale(1.05) translateY(-10px);
+}
+
+.popular-badge {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--fitness-red);
+  color: var(--white);
+  padding: 8px 25px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.savings-badge {
+  position: absolute;
+  top: 20px;
+  right: -10px;
+  background: var(--neon-green);
+  color: var(--primary-black);
+  padding: 5px 15px;
+  border-radius: 15px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.plan-header {
+  margin-bottom: 30px;
+  padding-bottom: 30px;
+  border-bottom: 2px solid var(--bg-light);
+}
+
+.plan-name {
+  font-size: 1.5rem;
+  color: var(--primary-black);
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.plan-price {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 5px;
+}
+
+.currency {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--gray-medium);
+}
+
+.amount {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 4rem;
+  font-weight: 800;
+  color: var(--primary-black);
+  line-height: 1;
+}
+
+.popular .amount {
+  color: var(--fitness-red);
+}
+
+.period {
+  color: var(--gray-medium);
+  font-size: 1rem;
+}
+
+.plan-features {
+  margin-bottom: 30px;
+}
+
+.features-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+
+.features-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.95rem;
+}
+
+.features-list li.included {
+  color: var(--text-dark);
+}
+
+.features-list li.not-included {
+  color: var(--gray-medium);
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  background: rgba(46, 204, 113, 0.15);
+  color: var(--neon-green);
+  border-radius: 50%;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.cross {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  background: rgba(136, 136, 136, 0.15);
+  color: var(--gray-medium);
+  border-radius: 50%;
+  font-size: 0.8rem;
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--primary-black);
+  border: 2px solid var(--primary-black);
+}
+
+.btn-outline:hover {
+  background: var(--primary-black);
+  color: var(--white);
+}
+
+.membership-note {
+  text-align: center;
+  color: var(--gray-medium);
+}
+
+.membership-note p {
+  margin-bottom: 10px;
+}
+
+.membership-note a {
+  color: var(--fitness-red);
+  font-weight: 600;
+}
+
+.membership-note a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 992px) {
+  .plans-grid {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .plan-card.popular {
+    transform: none;
+  }
+  
+  .plan-card.popular:hover {
+    transform: translateY(-10px);
+  }
+}

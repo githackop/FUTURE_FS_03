@@ -1,0 +1,132 @@
+.programs {
+  background: var(--bg-light);
+}
+
+.programs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.program-card {
+  background: var(--white);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s ease;
+}
+
+.program-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+}
+
+.program-image {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+
+.program-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.program-card:hover .program-image img {
+  transform: scale(1.1);
+}
+
+.program-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(17, 17, 17, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.program-card:hover .program-overlay {
+  opacity: 1;
+}
+
+.program-content {
+  padding: 25px;
+}
+
+.program-title {
+  font-size: 1.4rem;
+  color: var(--primary-black);
+  margin-bottom: 12px;
+}
+
+.program-red .program-title {
+  border-left: 4px solid var(--fitness-red);
+  padding-left: 15px;
+}
+
+.program-blue .program-title {
+  border-left: 4px solid var(--electric-blue);
+  padding-left: 15px;
+}
+
+.program-green .program-title {
+  border-left: 4px solid var(--neon-green);
+  padding-left: 15px;
+}
+
+.program-description {
+  color: var(--gray-medium);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.program-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.feature-tag {
+  background: var(--bg-light);
+  color: var(--text-dark);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.program-red .feature-tag {
+  border: 1px solid rgba(231, 76, 60, 0.3);
+}
+
+.program-blue .feature-tag {
+  border: 1px solid rgba(52, 152, 219, 0.3);
+}
+
+.program-green .feature-tag {
+  border: 1px solid rgba(46, 204, 113, 0.3);
+}
+
+@media (max-width: 992px) {
+  .programs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .programs-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .program-image {
+    height: 200px;
+  }
+}

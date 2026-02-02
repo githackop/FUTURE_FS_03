@@ -1,0 +1,185 @@
+.workout-plans {
+  background: var(--bg-light);
+}
+
+.level-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.level-tab {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 30px;
+  background: var(--white);
+  border: 2px solid var(--gray-light);
+  border-radius: 50px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  color: var(--text-dark);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.level-tab:hover {
+  border-color: var(--fitness-red);
+  color: var(--fitness-red);
+}
+
+.level-tab.active {
+  background: var(--primary-black);
+  border-color: var(--primary-black);
+  color: var(--white);
+}
+
+.level-icon {
+  font-size: 1.3rem;
+}
+
+.workout-content {
+  background: var(--white);
+  border-radius: 25px;
+  padding: 40px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+}
+
+.workout-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.workout-header h3 {
+  font-size: 2rem;
+  color: var(--primary-black);
+  margin-bottom: 15px;
+}
+
+.workout-meta {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 15px;
+}
+
+.meta-item {
+  color: var(--gray-medium);
+  font-weight: 500;
+}
+
+.workout-desc {
+  color: var(--gray-medium);
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.schedule-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.schedule-card {
+  background: var(--bg-light);
+  border-radius: 15px;
+  padding: 25px;
+  border-left: 4px solid var(--fitness-red);
+  transition: all 0.3s ease;
+}
+
+.schedule-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.schedule-card.rest-day {
+  border-left-color: var(--neon-green);
+  background: linear-gradient(135deg, rgba(46, 204, 113, 0.1), var(--bg-light));
+}
+
+.schedule-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--gray-light);
+}
+
+.schedule-day {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  color: var(--primary-black);
+}
+
+.schedule-focus {
+  background: var(--primary-black);
+  color: var(--white);
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.rest-day .schedule-focus {
+  background: var(--neon-green);
+  color: var(--primary-black);
+}
+
+.exercise-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.exercise-list li {
+  color: var(--text-dark);
+  font-size: 0.95rem;
+  padding-left: 20px;
+  position: relative;
+}
+
+.exercise-list li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--fitness-red);
+  font-weight: bold;
+}
+
+.rest-day .exercise-list li::before {
+  color: var(--neon-green);
+}
+
+.workout-cta {
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .level-tabs {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+  .level-tab {
+    padding: 12px 20px;
+    font-size: 0.9rem;
+  }
+  
+  .workout-content {
+    padding: 25px 20px;
+  }
+  
+  .workout-header h3 {
+    font-size: 1.5rem;
+  }
+  
+  .workout-meta {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
